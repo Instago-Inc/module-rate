@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>rate Documentation</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 48px 24px;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 28px;
+      }
+      .intro {
+        font-size: 16px;
+        color: #e2e8f0;
+      }
+      p {
+        margin: 0 0 16px;
+        color: #cbd5f5;
+      }
+      ul {
+        margin: 12px 0 0;
+        padding-left: 18px;
+      }
+      a {
+        color: #93c5fd;
+      }
+      .section {
+        margin-top: 28px;
+      }
+      .muted {
+        color: #94a3b8;
+        font-size: 14px;
+        margin: 6px 0 0;
+      }
+      .code {
+        background: #0b1220;
+        border: 1px solid #1e293b;
+        border-radius: 10px;
+        padding: 16px;
+        white-space: pre-wrap;
+        word-break: break-word;
+        font-size: 13px;
+        line-height: 1.5;
+        color: #e2e8f0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>module/rate - V8 module</h1>
+      <p class="intro">module/rate - V8 module</p>
+      <p class="muted">Learn more at <a href="https://instago.ai" target="_blank" rel="noopener">https://instago.ai</a>.</p>
+      <div class="section">
+        <h2>Technical reference</h2>
+        <p>module/rate - V8 module</p>
+<p>The rate module is a tiny example module that shows how to structure and export functions in this V8 runtime. It is intentionally small and meant as a starting point.</p>
+<p>Learn more at https://instago.ai.</p>
+<h2>Technical reference</h2>
+<h3>Exports</h3>
+<ul>
+<li><code>example(args)</code></li>
+</ul>
+<h3>Usage</h3>
+<pre class="code"><code>
+const rate = require(&#x27;rate@latest&#x27;);
+
+const result = rate.example({ hello: &#x27;world&#x27; });
+</code></pre>
+<h3>Configuration</h3>
+<p>No environment keys are required or optional. See <code>modules_cache/@instago/rate/latest/env.json</code>.</p>
+<h3>Examples</h3>
+<pre class="code"><code>
+const rate = require(&#x27;rate@latest&#x27;);
+
+const res = rate.example({ action: &#x27;ping&#x27; });
+if (res &amp;&amp; res.ok) {
+  console.log(&#x27;rate.example ok:&#x27;, res.args);
+}
+</code></pre>
+      </div>
+      
+    </main>
+  </body>
+</html>

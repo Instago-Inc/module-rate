@@ -1,0 +1,16 @@
+{
+  "name": "@instago/rate",
+  "version": "1.0.1",
+  "description": "Module rate",
+  "main": "index.js",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "instago",
+    "rate"
+  ],
+  "files": [
+    "index.js",
+    "ReadMe.MD",
+    "LICENSE"
+  ]
+}
